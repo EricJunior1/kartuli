@@ -5,7 +5,11 @@
   "type": "module",
   "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
   "files": ["src"],
-  "scripts": { "test": "node --test" },
+  "scripts": {
+    "test": "node --test",
+    "test:types": "tsc --noEmit --strict --module NodeNext --target ES2022 checks/types.ts"
+  },
+  "devDependencies": { "typescript": "5.9.3" },
   "engines": { "node": ">=20" },
   "keywords": ["georgian", "kartuli", "transliteration", "i18n", "slugify", "number-to-words"],
   "author": "Ani Pirosmanashvili",
